@@ -50,6 +50,11 @@ repositories:
     url: https://github.com/osrf/osrf_testing_tools_cpp.git
     version: jazzy
   
+  ros-drivers/audio_common:
+    type: git
+    url: https://github.com/ros-drivers/audio_common.git
+    version: 0.4.1
+
   ros-tooling/libstatistics_collector:
     type: git
     url: https://github.com/ros-tooling/libstatistics_collector.git
